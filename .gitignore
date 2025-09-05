@@ -1,0 +1,15 @@
+# Node dependencies
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Environment vars
+.env
+
+# Docker
+data/
+mongo-data/
+*.log
+
+# Vite build
+dist/
